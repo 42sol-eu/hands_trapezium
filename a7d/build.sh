@@ -1,5 +1,5 @@
 set -e 
-_a7d/activate_venv.sh
+a7d/activate_venv.sh
 
 uv version --bump patch
 uv build 

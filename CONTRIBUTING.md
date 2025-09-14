@@ -1,26 +1,26 @@
 # Contributing to Hands Trapezium
-
+//TODO: update description remove the things that are now done by hands-scaphoid 
 Thank you for your interest in contributing to Hands Trapezium! This document provides guidelines and information for contributors.
 
-## 🤝 Ways to Contribute
+## Ways to contribute
 
-- **Bug Reports**: Report bugs through GitHub issues
-- **Feature Requests**: Suggest new features or improvements
-- **Code Contributions**: Submit pull requests with bug fixes or new features
+- **Bug reports**: Report bugs through GitHub issues
+- **Feature requests**: Suggest new features or improvements
+- **Code contributions**: Submit pull requests with bug fixes or new features
 - **Documentation**: Improve documentation, examples, or tutorials
 - **Testing**: Help improve test coverage or add integration tests
 
-## 🚀 Getting Started
+## Getting started
 
-### Development Environment Setup
+### Development environment setup
 
-1. **Fork and Clone the Repository**
+1. **Fork and clone the repository**
    ```bash
-   git clone https://github.com/your-username/hands_trapezium.git
+   git clone https://github.com/{github-user-name}/hands_trapezium.git
    cd hands_trapezium
    ```
 
-2. **Install Development Dependencies**
+2. **Install development dependencies**
    ```bash
    # Using UV (recommended)
    uv sync --extra dev
@@ -29,7 +29,7 @@ Thank you for your interest in contributing to Hands Trapezium! This document pr
    pip install -e ".[dev]"
    ```
 
-3. **Verify Installation**
+3. **Verify installation**
    ```bash
    # Run tests
    pytest
@@ -41,20 +41,19 @@ Thank you for your interest in contributing to Hands Trapezium! This document pr
    mypy src
    ```
 
-### Development Tools
+### Development tools
 
 We use several tools to maintain code quality:
 
-- **Black**: Code formatting
+- **Ruff**: Code formatting
 - **isort**: Import sorting
-- **flake8**: Linting
 - **mypy**: Type checking
 - **pytest**: Testing
 - **pre-commit**: Git hooks
 
-## 🧪 Testing
+## Testing
 
-### Running Tests
+### Running tests
 
 ```bash
 # Run all tests
@@ -70,7 +69,7 @@ pytest tests/test_shell.py
 pytest tests/test_shell.py::TestShellRunMethod::test_run_allowed_command
 ```
 
-### Writing Tests
+### Writing tests
 
 - Place tests in the `tests/` directory
 - Use descriptive test names that explain what is being tested
@@ -94,23 +93,23 @@ class TestFeatureName:
         # Test error handling
 ```
 
-### Test Categories
+### Test categories
 
-- **Unit Tests**: Test individual functions and methods
-- **Integration Tests**: Test component interactions
-- **Security Tests**: Test security features and edge cases
+- **Unit tests**: Test individual functions and methods
+- **Integration tests**: Test component interactions
+- **Security tests**: Test security features and edge cases
 
-## 📝 Code Style
+## Code style
 
-### Code Formatting
+### Code formatting
 
-We use Black for code formatting with these settings:
+We use Ruff for code formatting with these settings:
 - Line length: 88 characters
 - Target Python version: 3.11+
 
 Format your code before submitting:
 ```bash
-black src tests
+ruff src tests
 isort src tests
 ```
 

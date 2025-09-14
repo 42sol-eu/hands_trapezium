@@ -1,13 +1,9 @@
-[build-system]
-requires = ["hatchling"]
-build-backend = "hatchling.build"
-
 [project]
 name = "hands-trapezium"
 version = "2025.0.19"
 description = "Secure shell execution context manager *for Python with ease*"
 readme = "README.md"
-license = "MIT"
+license = "Creators License, Multiboard.io based"
 authors = [
     {name = "Andreas Felix Häberle", email = "felix@42sol.eu"},
 ]
@@ -45,3 +41,7 @@ dev = [
     "pytest-cov>=7.0.0",
     "pytest-mock>=3.15.0",
 ]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
